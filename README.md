@@ -48,6 +48,3 @@ This pipeline is designed to run sequentially within a Jupyter Notebook or Googl
 * **Classification Performance:** Reached a Macro F1-Score of 0.905 across the 4 bacterial classes.
 * **Processing Scale:** Successfully evaluated across 1,706 full-resolution raw slides, detecting over 89,000 bacterial instances with a median classification confidence of 0.993.
 
-## ⚠️ Known Limitations
-* Ground-truth classes for segmentation were reconstructed via bounding box IoU matching against a separate detection dataset.
-* Gram-positive precision is slightly lower due to inherent and continuously-distributed color variability in real-world Gram stains.
