@@ -1,0 +1,15 @@
+# Dataset (download from Zenodo, see README)
+RawImageDataSet/
+DetectionDataSet/
+SegmentationDataSet/
+processed_data/
+
+# Model weights and intermediate artefacts
+*.pth
+*.pt
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/

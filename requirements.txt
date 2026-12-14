@@ -1,0 +1,13 @@
+# Developed on Google Colab (Python 3, PyTorch with CUDA on an NVIDIA T4).
+# For GPU support, install torch/torchvision following https://pytorch.org/get-started/locally/
+torch
+torchvision
+opencv-python-headless
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+pillow
+pycocotools
+albumentations
